@@ -1,4 +1,4 @@
-name: Validate cinema app
+name: Validate Poga Cinema
 
 on:
   push:
@@ -14,4 +14,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - run: npm install
       - run: npm test
